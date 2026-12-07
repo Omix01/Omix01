@@ -112,33 +112,6 @@ WhatsApp automation across [wppconnect](https://github.com/wppconnect-team/wppco
 
 ---
 
-## 📊 GitHub Analytics
-
-### 📈 GitHub Stats
-![](https://github-readme-stats.vercel.app/api?username=Omix01&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false)
-
-### 🔥 Streak Stats
-![](https://nirzak-streak-stats.vercel.app/?user=Omix01&theme=tokyonight&hide_border=false)
-
-### 🏷️ Top Languages
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Omix01&theme=tokyonight&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Omix01&theme=tokyonight&no-frame=false&no-bg=true&margin-w=4)
-
-### 🔝 Top Contributed Repositories
-![](https://github-contributor-stats.vercel.app/api?username=Omix01&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
----
-
-## 🧠 LeetCode
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/Omix01/)
-
-![LeetCode Stats](https://leetcard.jacoblin.cool/Omix01?theme=dark&font=Karma&ext=heatmap)
-
----
-
 ## 💰 Support My Work
 
 If you like what I build or want to support my open-source contributions:
